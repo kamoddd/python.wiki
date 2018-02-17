@@ -1,0 +1,1 @@
+TestKimBot - just example of "echo Bot"
